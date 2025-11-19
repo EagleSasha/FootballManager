@@ -1,0 +1,38 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "first_name": "Anton",
+      "last_name": "Sydorchuk",
+      "birth_date": "2006-01-18",
+      "status": "Основа",
+      "health_status": "Гуд",
+      "salary": 30000.0
+    }
+  ],
+  "stadiums": [
+    {
+      "id": 1,
+      "name": "Sas",
+      "seats": 1000000,
+      "price_per_seat": 35.0
+    },
+    {
+      "id": 2,
+      "name": "rrr",
+      "seats": 40000,
+      "price_per_seat": 12.0
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "date": "2024-12-12",
+      "opponent": "Барса",
+      "stadium_id": 1,
+      "spectators": 0,
+      "result": "Ще не проведені",
+      "player_ids": []
+    }
+  ]
+}
